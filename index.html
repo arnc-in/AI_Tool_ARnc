@@ -308,7 +308,7 @@ function buildLongPage(topics, targetWords){
 function escapeHTML(value){return value.replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));}
 const aboutHTML=buildLongPage(aboutTopics,5000);
 const privacyHTML=buildLongPage(privacyTopics,4000)+
- '<h3>Contact us</h3><p><strong>Contact us:- Website: AI Tool.ARnc<br>Privacy / Support Email: <a href="mailto:subham99209114@gmail.com">subham99209114@gmail.com</a><br>Contact no: <a href="tel:7544095688">7544095688</a></strong></p>';
+ '<h3>Contact us</h3><p><strong>Contact us:- Website: AI Tool.ARnc<br>Privacy / Support Email: <a href="mailto:arncdeveloper@gmail.com">arncdeveloper@gmail.com</a><br></strong></p>';
 const overlay=document.getElementById('infoOverlay'), infoTitle=document.getElementById('infoTitle'), infoContent=document.getElementById('infoContent');
 function openInfo(which){infoTitle.textContent=which==='about'?'About AI Tool.ARnc':'Privacy Policy';infoContent.innerHTML=which==='about'?aboutHTML:privacyHTML;overlay.classList.add('open');document.body.style.overflow='hidden';infoContent.scrollTop=0;}
 function closeInfo(){overlay.classList.remove('open');document.body.style.overflow='';}
